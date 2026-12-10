@@ -17,17 +17,12 @@ Install from the Cursor plugin marketplace, or add manually:
 
 ## Tools
 
-Once installed, the AI agent has access to 30+ tools across these categories:
+Once installed, the AI agent can:
 
-| Category | Tools | Description |
-|----------|-------|-------------|
-| **Threads** | 13 | Query, search, reply, assign, label, snooze, and manage support threads |
-| **Customers** | 5 | Look up customers, view their threads, create/update records |
-| **Tenants** | 5 | Manage tenant (company) records and custom fields |
-| **Help Center** | 6 | Browse and manage help center articles and groups |
-| **Labels** | 5 | Create, update, archive, and reorder label types |
-| **Thread Fields** | 6 | Manage custom thread field schemas and values |
-| **Workspace** | 4 | Get user profiles, workspace info, and assigned threads |
+- **Threads**: find, search and read threads, reply, add notes, assign, label, snooze, mark done, and set thread fields
+- **Customers and accounts**: look up customers and accounts, view their threads, and update records
+- **Help center**: search, read, and create or update articles
+- **Workspace**: get your profile, your assigned threads, and thread metrics
 
 ## Authentication
 
