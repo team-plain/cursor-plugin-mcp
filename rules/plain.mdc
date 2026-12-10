@@ -1,5 +1,5 @@
 ---
-description: Guidelines for using the Plain MCP tools to manage support threads, customers, tenants, and help center content.
+description: Guidelines for using the Plain MCP tools to manage support threads, customers, accounts, and help center content.
 globs:
 alwaysApply: true
 ---
@@ -12,47 +12,40 @@ You have access to the Plain MCP server which connects to the user's Plain works
 
 ### Threads
 - **getThreads** / **getThreadDetails** / **searchThreads**: Query and search support threads.
+- **threadByRef**: Look up a thread by its ref, such as `T-1234`.
 - **replyToThread**: Send a reply to a customer thread.
 - **addGeneratedReply**: Add an AI-generated draft reply for review.
-- **assignThread** / **unassignThread**: Assign or unassign threads to team members.
+- **assignThread**: Assign a thread to a team member.
 - **markThreadAsDone** / **markThreadAsTodo**: Change thread status.
 - **snoozeThread**: Snooze a thread until a specified time.
-- **changeThreadPriority**: Adjust thread priority.
 - **addLabels** / **removeLabels**: Manage thread labels.
 - **createNote**: Add an internal note to a thread.
 
 ### Customers
-- **getCustomers** / **getCustomerDetails** / **searchCustomers**: Look up customer information.
+- **getCustomerDetails** / **searchCustomers**: Look up customer information.
 - **getCustomerThreads**: Get all threads for a specific customer.
 - **upsertCustomer**: Create or update a customer record.
 
-### Tenants
-- **getTenants** / **getTenantDetails** / **searchTenants**: Query tenant (company) information.
-- **upsertTenant**: Create or update a tenant.
-- **upsertTenantField**: Set custom fields on a tenant.
+### Accounts
+- **accounts** / **account** / **searchAccounts**: Query account (company) information.
+- **upsertAccountField**: Set custom fields on an account.
 
 ### Thread fields
 - **getThreadFieldSchemas**: List available thread field schemas.
-- **createThreadFieldSchema** / **updateThreadFieldSchema** / **deleteThreadFieldSchema**: Manage thread field schemas.
-- **upsertThreadField** / **bulkUpsertThreadFields**: Set custom field values on threads.
-- **reorderThreadFieldSchemas**: Change the display order of thread fields.
+- **upsertThreadField**: Set a custom field value on a thread.
 
 ### Labels
 - **getLabels**: List all label types.
-- **createLabelType** / **updateLabelType**: Manage label types.
-- **archiveLabelType** / **unarchiveLabelType**: Archive or restore label types.
-- **moveLabelType**: Reorder a label type.
 
 ### Help center
-- **getHelpCenters** / **getHelpCenterArticles** / **getHelpCenterArticle**: Browse help center content.
-- **getHelpCenterArticleBySlug**: Look up an article by its URL slug.
-- **getHelpCenterArticleGroups**: Get article groupings.
+- **getHelpCenterArticles** / **helpCenterArticle**: Browse help center content.
+- **helpCenterArticleBySlug**: Look up an article by its URL slug.
 - **upsertHelpCenterArticle**: Create or update a help center article.
 
 ### Workspace
 - **getMyUser**: Get the authenticated user's profile.
 - **getMyWorkspace**: Get workspace details.
-- **getUserByEmail**: Look up a team member by email.
+- **users**: List the workspace's team members.
 - **getMyAssignedThreads**: Get threads assigned to the authenticated user.
 
 ## Guidelines
