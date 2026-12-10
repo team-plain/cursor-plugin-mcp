@@ -4,7 +4,7 @@ Connect [Cursor](https://cursor.com) to your [Plain](https://plain.com) workspac
 
 ## What's included
 
-- **MCP Server** — Connects to Plain's remote MCP server (`https://mcp.plain.com/mcp?tools=core`) with OAuth authentication. `?tools=core` lists Plain's most-used tools, because Cursor keeps at most 128 tools per server. Calls to other tools still work. No API keys required.
+- **MCP Server** — Connects to Plain's remote MCP server (`https://mcp.plain.com/mcp?tools=core`) with OAuth authentication. Uses Plain's [smaller tool list](https://www.plain.com/docs/integrations/mcp-server#use-a-smaller-tool-list), because Cursor caps how many tools a server can list. No API keys required.
 - **Rules** — Contextual guidelines that help the AI agent use Plain tools effectively.
 
 ## Installation
